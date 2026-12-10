@@ -362,15 +362,16 @@ img:hover {
   font-size: 26px;
 }
 
-.footer a {
+.footer a,
+.footer a:visited {
   color: rgb(212, 182, 245);
-  text-decoration-color: rgba(212, 182, 245, 0.45);
+  text-decoration: none;
 }
 
 .footer a:hover,
 .footer a:focus-visible {
   color: #ffffff;
-  text-decoration-color: #ffffff;
+  text-decoration: none;
 }
 
 .lang {
@@ -409,4 +410,25 @@ img:hover {
   .spec {
     grid-template-columns: 1fr;
   }
+}
+
+/* Посилання — без підкреслення та без синього кольору */
+a,
+a:visited {
+  color: rgb(224, 193, 138);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+a:hover,
+a:focus-visible {
+  color: rgb(245, 224, 179);
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid rgb(220, 200, 139);
+  outline-offset: 3px;
 }
